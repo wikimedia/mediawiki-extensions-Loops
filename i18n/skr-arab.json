@@ -1,0 +1,13 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"loops-desc": "لوپ چلاوݨ کیتے تجزیہ کار فنکشن",
+	"loops_max": "لوپ دی ودھ توں ودھ گݨتری تھی ڳئی ہے",
+	"loops-limitreport-count-limited": "ExtLoops ڳݨتری",
+	"loops-limitreport-count-unlimited": "ExtLoops ڳݨتری",
+	"loops-config-countlimit": "ترتیب متغیر جیہڑا منظور شدہ لوپ دی ودھ توں ودھ گݨتری مقرر کریندے ('-1' => کوئی حد کائنی)۔ '#forargs' اتے '#fornumargs' ایں حد وچ شمار نئیں تھیندے۔",
+	"loops-config-enabledfunctions": "مقرر کرݨ ݙیندا ہے جو 'Loops' دیاں کیہڑیاں خصوصیات وکی کیتے چالو تھیوݨیاں چاہیدیاں ہن۔ جے توسیع 'Variables' نصب کائنی، تاں '#loop'، '#forargs' تے '#fornumargs' خودکار طور تے بند تھی ویسن۔"
+}
